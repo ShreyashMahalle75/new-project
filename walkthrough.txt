@@ -1,0 +1,34 @@
+
+Project Walkthrough (English)
+-----------------------------
+1) Approach
+- Simple Flask backend with REST endpoints for Comments and Tasks.
+- SQLAlchemy ORM, SQLite for easy setup.
+- Automated tests using pytest. Tests create a task, create comment, update and delete.
+- Frontend: a small single-file JS app to interact with the backend, demonstrating Add/Edit/Delete for tasks and comments.
+
+2) Key decisions
+- Use SQLite to avoid DB setup for reviewers.
+- Keep endpoints RESTful and return JSON.
+- Keep code readable with comments and straightforward logic.
+
+3) Trade-offs & Technical debt
+- No authentication or authorization added (omitted for speed).
+- Single-file models (for brevity) — in production split modules and use blueprints.
+- No CI pipeline included; tests are local via pytest.
+
+Project Walkthrough (Hindi - simple)
+-----------------------------------
+1) Approach
+- Flask backend banaya gaya hai jisme Task aur Comment models hain. REST APIs JSON return karti hain.
+- SQLite use kiya gaya hai taki reviewer ko koi DB setup na karna pade.
+- Pytest se automated tests diye gaye hain jo comment create, update, delete karte hain.
+- Frontend ek chhota sa JS app hai jo backend ko call karke tasks aur comments manage karta hai.
+
+2) Key decisions
+- Simplicity aur reviewer-friendliness pe focus kiya — SQLite, minimal dependencies.
+- CRUD operations clean aur RESTful rakhe gaye.
+
+3) Trade-offs
+- Authentication skip kiya gaya hai (assessment ke liye).
+- Production-quality structure ko thoda simplify kiya gaya hai for readability.
